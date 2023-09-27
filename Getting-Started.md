@@ -25,45 +25,45 @@ If your antivirus doesn't let you to download the cheat engine you have 4 option
 
 
 # Installing FC 24 Cheat Table
-To install FC 24 Cheat Table you need to download [latest version of it](https://www.patreon.com/xAranaktu/posts?filters%5Btag%5D=CM%20Cheat%20Table) from patreon page
+To install FC 24 Cheat Table you need to download [latest version of it](https://www.patreon.com/collection/96430) from patreon page
 
-![](https://i.imgur.com/SyInHso.png)
+![](https://i.imgur.com/TqqqsXc.png)
 
-## FC 24 CT v23.X.X.X.zip
+## FC 24 CT v24.X.X.X.zip
 
 For the .zip file then you also need [Winrar](https://www.rarlab.com/download.htm) or [7zip](https://www.7-zip.org/) to unzip the archive.
 
 __IF YOU RUN IT WITHOUT UNZIPPING IT WILL NOT WORK__
 
 1. (optional) Move the downloaded zip file to your desktop. It will be easier to find and access it later
-2. Unzip the content of `FC 24 CT v23.X.X.X.zip`. To do it, right click on the file and then press extract to `FC 24 Cheat Table\`
+2. Unzip the content of `FC 24 CT v24.X.X.X.zip`. To do it, right click on the file and then press extract to `FC 24 Cheat Table\`
 
-![](https://i.imgur.com/3y8Caoj.png)
+![](https://i.imgur.com/LOdlhzP.png)
 
-3. The `FC 24 Cheat Table` folder should appear in the same directory where `FC 24 CT v23.X.X.X.zip` file was. 
-4. (optional) You can delete the "FC 24 - CT v23.X.X.X.zip" file as you no longer need it.
+3. The `FC 24 Cheat Table` folder should appear in the same directory where `FC 24 CT v24.X.X.X.zip` file was. 
+4. (optional) You can delete the "FC 24 - CT v24.X.X.X.zip" file as you no longer need it.
 5. Done
 
 After unziping your folder with cheat table should look like this:
 
-![](https://i.imgur.com/CIxuVMZ.png)
+![](https://i.imgur.com/nQBhwWp.png)
 
 Now, it's important to not move the files around! May of you do this and then you have errors, like `lua/main` not found.
 So, please, keep the original file structure. 
 
 # Run FC 24 with FC 24 Live Editor
 
-As mentioned on the beggining of this guide, you need to run the Live Editor before you start FIFA. It's required to bypass the anticheat. Cheat Table on it's own won't work without it
+As mentioned on the beginning of this guide, you need to run the Live Editor before you start the game. It's required to bypass the anticheat. Cheat Table on it's own won't work without it
 
 Getting started guide for the Live Editor is available [here](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Getting-Started).
 
 
 # Run FC 24 Cheat Table
 1. Run FC 24 Live Editor & enter main menu
-![FC 24 Main Menu](https://i.imgur.com/gkID4oc.jpeg)
+![FC 24 Main Menu](https://i.imgur.com/ToLZGDf.jpeg)
 2. Run Cheat Engine
 3. If you have installed the cheat engine properly you should be able to open the cheat table by simply double clicking on `FC24.CETRAINER` file. The other method to open the `FC24.CETRAINER` file is to run the cheat engine -> file -> Load (CTRL + O) -> nativate to file and open it, then wait a few seconds until it will finish loading. During this process Cheat Engine may not responding. It's normal behaviour. Just wait patiently.
-![Opening Cheat Table](https://i.imgur.com/WgPDilM.gif)
+![Opening Cheat Table](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzd6YWZmd2IyMHhycmZienEweHFtdWs2M3Zzcm4xZDh3bXIwdGd2ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/z3TwAsBNICHX5uxlx2/giphy.gif)
 4. You should get the popup message "Ready to use". Which means that everything has loaded and you can start using the tool.
 
 # Activating Features
