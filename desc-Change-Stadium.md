@@ -12,7 +12,7 @@
 **DESCRIPTION**:
   Change stadium where the next match will be played.
 
-  FIFA 23 ids: https://bit.ly/FC-24-IDs
+  FC 24 ids: https://bit.ly/FC-24-IDs
   You can use the "tabs" at the bottom of the page to navigate what section you want.
   For Stadium ids check 'Stadiums' tab
 

@@ -20,7 +20,7 @@ To create transfer offer for your player in player career mode:
 
 ![](https://i.imgur.com/yPo6sUh.png)
 
-- FIFA 23 Team IDs -> [Here](https://bit.ly/FC-24-IDs)
+- FC 24 Team IDs -> [Here](https://bit.ly/FC-24-IDs)
 
 - Let's say you want to go from FC Barcelona (ID: 241) to Manchester United (ID: 11) then in "New Team ID" put `11` and in Current Team ID put `241`. Transfer Sum and wage doesn't matter much, you can put there almost whatever if you are reasonable (like 2 bilions wage may be problematic for the game...).
 

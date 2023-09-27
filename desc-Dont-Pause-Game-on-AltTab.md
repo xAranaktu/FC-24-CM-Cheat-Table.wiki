@@ -7,7 +7,7 @@
 **RISK LEVEL**: 0/5 (There is no chance that this script will harm your cm save.)
 
 **DESCRIPTION**:
-When script is activate match will not be pause when your FIFA window will lose focus.
+When script is activate match will not be pause when your FC window will lose focus.
 
 **HOW TO USE**:
 Just activate the script

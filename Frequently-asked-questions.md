@@ -19,16 +19,16 @@
   - Click on 'Execute' button to execute script and wait for 'done' message box.
 
 * __Can I buy player who “recently joined a club”?__
-  - Yes, you need to edit "playerjointeamdate". Value "158239" should be fine. You will find it in "FIFA Database->Database Tables->Players table->Player Info".
+  - Yes, you need to edit "playerjointeamdate". Value "158239" should be fine. You will find it in "FC Database->Database Tables->Players table->Player Info".
 
 * __Where I can find teamid/playerid/bootid etc.?__
   - For teamids and playerids I use [sofifa](https://sofifa.com/) or [FIFATracker](https://fifatracker.net)
-  - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FIFA 23 IDs sheet](https://bit.ly/FC-24-IDs)
+  - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FC 24 IDs sheet](https://bit.ly/FC-24-IDs)
   - Some of the IDs can be also found in [game database](http://soccergaming.com/index.php?threads/FC-24-dbs.6471000/)
 
 * __How can I make player to retire/not retire?__
   - Change the `isretiring` field. 
-    - In Cheat table you can find it under `FIFA Database Tables -> Players Table -> Player Info` 
+    - In Cheat table you can find it under `FC Database Tables -> Players Table -> Player Info` 
 ![](https://i.imgur.com/qL6krow.png)
     - In `GUI -> Players Editor`, here:
 ![](https://i.imgur.com/AlSYzEW.png)

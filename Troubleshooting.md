@@ -13,7 +13,7 @@ The most easiest fix for most of the errors is to just restart FIFA and Cheat En
 
     ![](https://i.imgur.com/rXlx3NS.png)
 
-    * It's because you didn't unziped the archive (trying to run it from the winrar level) or you have moved the `FIFA23.CETrainer` directly to your desktop (or any other location) without other files which are also important. Read the [Getting Started](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/wiki/Getting-Started) again, it's covered there.
+    * It's because you didn't unziped the archive (trying to run it from the winrar level) or you have moved the `FC24.CETrainer` directly to your desktop (or any other location) without other files which are also important. Read the [Getting Started](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/wiki/Getting-Started) again, it's covered there.
 
 * "Dragging and dropping cheat table into cheat engine doesn't work"
     * It just doesn't work in newest versions of the Cheat Engine. I don't know why. Use other methods to open the cheat table -> Read [Getting Started](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/wiki/Getting-Started)
@@ -22,13 +22,13 @@ The most easiest fix for most of the errors is to just restart FIFA and Cheat En
     ![](https://i.imgur.com/YvurBzf.png)
     * Install latest version of the cheat engine. The version you have isn't supported.
 
-* "I don't have the `FIFA23.CETRAINER`, but just `FIFA23`"
+* "I don't have the `FC24.CETRAINER`, but just `FC24`"
     * Probably because you have hidden file extensions in your system. It's not a problem at all
 
-* "I don't have the cheat engine icon near `FIFA23.CETRAINER` as you"
+* "I don't have the cheat engine icon near `FC24.CETRAINER` as you"
     * You didn't installed the cheat engine properly. Reinstall cheat engine.
 
-* "Failure determining what FIFA23.exe means"
+* "Failure determining what FC24.exe means"
     * This error occurs if you are not using 64bit version of the Cheat Engine. So, use "cheatengine-x86_64.exe" not "cheatengine-i386.exe" (or any other)
 
 * "Error:.\lua/imports/MemoryManager.lua:289: Could not find valid offset for: ScreenID"
