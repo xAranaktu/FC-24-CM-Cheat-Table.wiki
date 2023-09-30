@@ -1,6 +1,6 @@
 # Creating Job Offer in manager career mode
 
-FC 24 Team IDs -> [Here](https://bit.ly/FC-24-IDs)
+FC 24 Team IDs -> [Here](https://bit.ly/EAFC-24-IDS)
 
 
 Video Tutorial -> [Here](https://www.youtube.com/watch?v=msWiMmMOsx4)
@@ -12,7 +12,7 @@ Video Tutorial -> [Here](https://www.youtube.com/watch?v=msWiMmMOsx4)
 
 ![](https://i.imgur.com/RHi8rxJ.png)
 
-2. In "Club Team ID" put ID where you want to go to ([FC 24 IDs](https://bit.ly/FC-24-IDs)). For example if you want to go to Real Madrid put `243` there
+2. In "Club Team ID" put ID where you want to go to ([FC 24 IDs](https://bit.ly/EAFC-24-IDS)). For example if you want to go to Real Madrid put `243` there
 
 ![](https://i.imgur.com/KcWgZDj.png)
 
@@ -34,7 +34,7 @@ Video Tutorial -> [Here](https://www.youtube.com/watch?v=msWiMmMOsx4)
 
 ![](https://i.imgur.com/MEIfVVg.png)
 
-2. In "National Team ID" put ID of the team you want to manager ([FC 24 IDs](https://bit.ly/FC-24-IDs)). For example if you want to manager France then put `1335` there
+2. In "National Team ID" put ID of the team you want to manager ([FC 24 IDs](https://bit.ly/EAFC-24-IDS)). For example if you want to manager France then put `1335` there
 
 3. Load your manager career mode save
 
