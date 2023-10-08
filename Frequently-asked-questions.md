@@ -23,7 +23,7 @@
 
 * __Where I can find teamid/playerid/bootid etc.?__
   - For teamids and playerids I use [sofifa](https://sofifa.com/) or [FIFATracker](https://fifatracker.net)
-  - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FC 24 IDs sheet](https://bit.ly/FC-24-IDs)
+  - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FC 24 IDs sheet](https://bit.ly/EAFC-24-IDS)
   - Some of the IDs can be also found in [game database](http://soccergaming.com/index.php?threads/FC-24-dbs.6471000/)
 
 * __How can I make player to retire/not retire?__

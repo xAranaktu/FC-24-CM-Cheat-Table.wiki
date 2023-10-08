@@ -1,6 +1,6 @@
 This guide describes how to change the head model of the user team manager.
 
-You can find the IDs in [FC 24 IDs sheet](https://bit.ly/FC-24-IDs) in "Head Models" tab.
+You can find the IDs in [FC 24 IDs sheet](https://bit.ly/EAFC-24-IDS) in "Head Models" tab.
 ![](https://i.imgur.com/1ZSwVvt.png)
 
 In this example I'll show you how to change the head model from Generic to Xavi.
@@ -25,7 +25,7 @@ First of all, it's not possible to change the manager name with cheat table at t
 
 5. To change the head model you need to edit:
     - (Only for user team) `ManagerID` - I set this value to 99999, but you can use any id that is unique and ofc. it's not equal to 9999.
-    - `headassetid` - The ID of Head Model. Check [FC 24 IDs sheet](https://bit.ly/FC-24-IDs).
+    - `headassetid` - The ID of Head Model. Check [FC 24 IDs sheet](https://bit.ly/EAFC-24-IDS).
     
     **Head asset isn't affected by skintone color!** so if you don't want to have Ronaldinho dark head with white hands then edit skintonecode field. IDs from 1 to 10 (I think), where 1 is very light and 10 is very dark.
     - `hashighqualityhead` - I always set it on "True". I don't know if it's required tho.
