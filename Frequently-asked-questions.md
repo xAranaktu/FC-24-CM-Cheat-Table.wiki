@@ -9,7 +9,7 @@
   - If you have got a request write [here](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/labels/enhancement) and maybe one day you will see it added to the table.
 
 * __Where can I report bug?__
-  - On [Discord](https://discord.gg/va9EtdB) or [here](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/labels/bug)
+  - On [Discord](https://discord.gg/SbV45F7FJk) or [here](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/labels/bug)
   
 * __How can I use lua scripts from "users scripts" folder?__
   - https://i.imgur.com/xZMqzTc.gifv
