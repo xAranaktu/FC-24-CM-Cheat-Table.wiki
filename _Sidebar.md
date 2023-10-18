@@ -16,3 +16,4 @@
   * [CPU vs. CPU](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/wiki/CPUvsCPU)
   * Player Career
     * [999 Skill Points](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/wiki/999-Skill-Points)
+    * [VPRO Contract](https://github.com/xAranaktu/FC-24-CM-Cheat-Table/wiki/VPRO-Contract)
